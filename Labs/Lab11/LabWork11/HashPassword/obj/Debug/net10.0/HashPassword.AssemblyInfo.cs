@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HashPassword")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e04d597c13adf8053886cd018e8a900d589670fa")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c35a8f6219120cf86bd62b2ee897bbb36187db5f")]
 [assembly: System.Reflection.AssemblyProductAttribute("HashPassword")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HashPassword")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
