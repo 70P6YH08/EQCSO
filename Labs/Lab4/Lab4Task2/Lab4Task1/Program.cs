@@ -14,7 +14,7 @@ Dictionary<char, string> endpoints = new()
 
 using (var client = new HttpClient
 {
-    BaseAddress = new Uri("http://localhost:8081"),
+    BaseAddress = new Uri("http://localhost:8080"),
 }){
     char action;
     var selectedEndpoint = "";
@@ -26,9 +26,7 @@ using (var client = new HttpClient
             Console.WriteLine($"[{endpoint.Key}] - {endpoint.Value}");
 
         do
-        {
             action = Console.ReadKey(true).KeyChar;
-        }
         while (!endpoints.Keys.Contains(action));
 
         selectedEndpoint = endpoints[action];

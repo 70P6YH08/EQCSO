@@ -1,24 +1,7 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\221\\Students\\ispp-31\\\u041E\u041A\u0424\u041A\u0421\\Labs\\Lab7\\LabWork7\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{13E826ED-3BD9-1DFA-D854-196F1F710BF4}|LabWork7\\Task1.csproj|c:\\users\\221\\students\\ispp-31\\\u043E\u043A\u0444\u043A\u0441\\labs\\lab7\\labwork7\\labwork7\\scriptinghost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{13E826ED-3BD9-1DFA-D854-196F1F710BF4}|LabWork7\\Task1.csproj|solutionrelative:labwork7\\scriptinghost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{13E826ED-3BD9-1DFA-D854-196F1F710BF4}|LabWork7\\Task1.csproj|c:\\users\\221\\students\\ispp-31\\\u043E\u043A\u0444\u043A\u0441\\labs\\lab7\\labwork7\\labwork7\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{13E826ED-3BD9-1DFA-D854-196F1F710BF4}|LabWork7\\Task1.csproj|solutionrelative:labwork7\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{13E826ED-3BD9-1DFA-D854-196F1F710BF4}|LabWork7\\Task1.csproj|c:\\users\\221\\students\\ispp-31\\\u043E\u043A\u0444\u043A\u0441\\labs\\lab7\\labwork7\\labwork7\\automation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{13E826ED-3BD9-1DFA-D854-196F1F710BF4}|LabWork7\\Task1.csproj|solutionrelative:labwork7\\automation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{13E826ED-3BD9-1DFA-D854-196F1F710BF4}|LabWork7\\Task1.csproj|c:\\users\\221\\students\\ispp-31\\\u043E\u043A\u0444\u043A\u0441\\labs\\lab7\\labwork7\\labwork7\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{13E826ED-3BD9-1DFA-D854-196F1F710BF4}|LabWork7\\Task1.csproj|solutionrelative:labwork7\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    }
-  ],
+  "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -26,7 +9,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": -1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -39,61 +22,6 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Automation.cs",
-              "DocumentMoniker": "C:\\Users\\221\\Students\\ispp-31\\\u041E\u041A\u0424\u041A\u0421\\Labs\\Lab7\\LabWork7\\LabWork7\\Automation.cs",
-              "RelativeDocumentMoniker": "LabWork7\\Automation.cs",
-              "ToolTip": "C:\\Users\\221\\Students\\ispp-31\\\u041E\u041A\u0424\u041A\u0421\\Labs\\Lab7\\LabWork7\\LabWork7\\Automation.cs",
-              "RelativeToolTip": "LabWork7\\Automation.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAA1wBQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T16:38:45.447Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\221\\Students\\ispp-31\\\u041E\u041A\u0424\u041A\u0421\\Labs\\Lab7\\LabWork7\\LabWork7\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "LabWork7\\MainWindow.xaml",
-              "ToolTip": "C:\\Users\\221\\Students\\ispp-31\\\u041E\u041A\u0424\u041A\u0421\\Labs\\Lab7\\LabWork7\\LabWork7\\MainWindow.xaml",
-              "RelativeToolTip": "LabWork7\\MainWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-23T14:02:42.202Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\221\\Students\\ispp-31\\\u041E\u041A\u0424\u041A\u0421\\Labs\\Lab7\\LabWork7\\LabWork7\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "LabWork7\\MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\221\\Students\\ispp-31\\\u041E\u041A\u0424\u041A\u0421\\Labs\\Lab7\\LabWork7\\LabWork7\\MainWindow.xaml.cs",
-              "RelativeToolTip": "LabWork7\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAEYAAAAAAAAAAAAYwE0AAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T14:02:55.05Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "ScriptingHost.cs",
-              "DocumentMoniker": "C:\\Users\\221\\Students\\ispp-31\\\u041E\u041A\u0424\u041A\u0421\\Labs\\Lab7\\LabWork7\\LabWork7\\ScriptingHost.cs",
-              "RelativeDocumentMoniker": "LabWork7\\ScriptingHost.cs",
-              "ToolTip": "C:\\Users\\221\\Students\\ispp-31\\\u041E\u041A\u0424\u041A\u0421\\Labs\\Lab7\\LabWork7\\LabWork7\\ScriptingHost.cs",
-              "RelativeToolTip": "LabWork7\\ScriptingHost.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T14:01:35.185Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
             }
           ]
         }
