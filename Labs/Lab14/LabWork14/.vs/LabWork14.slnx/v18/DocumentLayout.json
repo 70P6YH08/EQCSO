@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\221\\Students\\ispp-31\\\u041E\u041A\u0424\u041A\u0421\\Labs\\Lab14\\LabWork14\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9C564D0B-AB9E-4396-986A-567542CFC1CD}|LabWork14Server\\LabWork14Server.csproj|c:\\users\\221\\students\\ispp-31\\\u043E\u043A\u0444\u043A\u0441\\labs\\lab14\\labwork14\\labwork14server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C564D0B-AB9E-4396-986A-567542CFC1CD}|LabWork14Server\\LabWork14Server.csproj|solutionrelative:labwork14server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23262D66-705F-465A-975F-1DBC0F684974}|LabWork14\\LabWork14.csproj|c:\\users\\221\\students\\ispp-31\\\u043E\u043A\u0444\u043A\u0441\\labs\\lab14\\labwork14\\labwork14\\views\\chatwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{23262D66-705F-465A-975F-1DBC0F684974}|LabWork14\\LabWork14.csproj|solutionrelative:labwork14\\views\\chatwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23262D66-705F-465A-975F-1DBC0F684974}|LabWork14\\LabWork14.csproj|c:\\users\\221\\students\\ispp-31\\\u043E\u043A\u0444\u043A\u0441\\labs\\lab14\\labwork14\\labwork14\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{23262D66-705F-465A-975F-1DBC0F684974}|LabWork14\\LabWork14.csproj|solutionrelative:labwork14\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23262D66-705F-465A-975F-1DBC0F684974}|LabWork14\\LabWork14.csproj|c:\\users\\221\\students\\ispp-31\\\u043E\u043A\u0444\u043A\u0441\\labs\\lab14\\labwork14\\labwork14\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23262D66-705F-465A-975F-1DBC0F684974}|LabWork14\\LabWork14.csproj|solutionrelative:labwork14\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23262D66-705F-465A-975F-1DBC0F684974}|LabWork14\\LabWork14.csproj|c:\\users\\221\\students\\ispp-31\\\u043E\u043A\u0444\u043A\u0441\\labs\\lab14\\labwork14\\labwork14\\views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23262D66-705F-465A-975F-1DBC0F684974}|LabWork14\\LabWork14.csproj|solutionrelative:labwork14\\views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23262D66-705F-465A-975F-1DBC0F684974}|LabWork14\\LabWork14.csproj|c:\\users\\221\\students\\ispp-31\\\u043E\u043A\u0444\u043A\u0441\\labs\\lab14\\labwork14\\labwork14\\views\\chatwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23262D66-705F-465A-975F-1DBC0F684974}|LabWork14\\LabWork14.csproj|solutionrelative:labwork14\\views\\chatwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23262D66-705F-465A-975F-1DBC0F684974}|LabWork14\\LabWork14.csproj|c:\\users\\221\\students\\ispp-31\\\u043E\u043A\u0444\u043A\u0441\\labs\\lab14\\labwork14\\labwork14\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{23262D66-705F-465A-975F-1DBC0F684974}|LabWork14\\LabWork14.csproj|solutionrelative:labwork14\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\221\\Students\\ispp-31\\\u041E\u041A\u0424\u041A\u0421\\Labs\\Lab14\\LabWork14\\LabWork14\\App.xaml.cs",
+              "RelativeDocumentMoniker": "LabWork14\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\221\\Students\\ispp-31\\\u041E\u041A\u0424\u041A\u0421\\Labs\\Lab14\\LabWork14\\LabWork14\\App.xaml.cs",
+              "RelativeToolTip": "LabWork14\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T12:59:02.766Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\221\\Students\\ispp-31\\\u041E\u041A\u0424\u041A\u0421\\Labs\\Lab14\\LabWork14\\LabWork14\\App.xaml",
+              "RelativeDocumentMoniker": "LabWork14\\App.xaml",
+              "ToolTip": "C:\\Users\\221\\Students\\ispp-31\\\u041E\u041A\u0424\u041A\u0421\\Labs\\Lab14\\LabWork14\\LabWork14\\App.xaml",
+              "RelativeToolTip": "LabWork14\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-04T12:58:57.815Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChatWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\221\\Students\\ispp-31\\\u041E\u041A\u0424\u041A\u0421\\Labs\\Lab14\\LabWork14\\LabWork14\\Views\\ChatWindow.xaml.cs",
+              "RelativeDocumentMoniker": "LabWork14\\Views\\ChatWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\221\\Students\\ispp-31\\\u041E\u041A\u0424\u041A\u0421\\Labs\\Lab14\\LabWork14\\LabWork14\\Views\\ChatWindow.xaml.cs",
+              "RelativeToolTip": "LabWork14\\Views\\ChatWindow.xaml.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAIAwwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T12:23:26.176Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\221\\Students\\ispp-31\\\u041E\u041A\u0424\u041A\u0421\\Labs\\Lab14\\LabWork14\\LabWork14\\Views\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "LabWork14\\Views\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\221\\Students\\ispp-31\\\u041E\u041A\u0424\u041A\u0421\\Labs\\Lab14\\LabWork14\\LabWork14\\Views\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "LabWork14\\Views\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T12:21:02.029Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\221\\Students\\ispp-31\\\u041E\u041A\u0424\u041A\u0421\\Labs\\Lab14\\LabWork14\\LabWork14\\Views\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "LabWork14\\Views\\LoginWindow.xaml",
+              "ToolTip": "C:\\Users\\221\\Students\\ispp-31\\\u041E\u041A\u0424\u041A\u0421\\Labs\\Lab14\\LabWork14\\LabWork14\\Views\\LoginWindow.xaml",
+              "RelativeToolTip": "LabWork14\\Views\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-04T12:17:55.242Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChatWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\221\\Students\\ispp-31\\\u041E\u041A\u0424\u041A\u0421\\Labs\\Lab14\\LabWork14\\LabWork14\\Views\\ChatWindow.xaml",
+              "RelativeDocumentMoniker": "LabWork14\\Views\\ChatWindow.xaml",
+              "ToolTip": "C:\\Users\\221\\Students\\ispp-31\\\u041E\u041A\u0424\u041A\u0421\\Labs\\Lab14\\LabWork14\\LabWork14\\Views\\ChatWindow.xaml",
+              "RelativeToolTip": "LabWork14\\Views\\ChatWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-04T12:17:01.949Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\221\\Students\\ispp-31\\\u041E\u041A\u0424\u041A\u0421\\Labs\\Lab14\\LabWork14\\LabWork14Server\\Program.cs",
+              "RelativeDocumentMoniker": "LabWork14Server\\Program.cs",
+              "ToolTip": "C:\\Users\\221\\Students\\ispp-31\\\u041E\u041A\u0424\u041A\u0421\\Labs\\Lab14\\LabWork14\\LabWork14Server\\Program.cs",
+              "RelativeToolTip": "LabWork14Server\\Program.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAawDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T11:48:58.431Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

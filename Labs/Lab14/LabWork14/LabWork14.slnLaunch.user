@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "LabWork14\\LabWork14.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "LabWork14Server\\LabWork14Server.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
