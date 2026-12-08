@@ -107,4 +107,15 @@ app.MapGet("/keys/{keyId}/{hardwareId}", async (Guid keyId, string hardwareId, A
 
 });
 
+app.MapGet("/licenses", async (AppDbContext context) =>
+{
+    var licenses = await context.Licenses
+        .AsNoTracking()
+        .ToListAsync();
+
+    return licenses is not null
+        ? Results.Ok(licenses)
+        : Results.NotFound();
+});
+
 app.Run();

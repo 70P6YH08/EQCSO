@@ -35,21 +35,27 @@ async Task ProcessClientAsync(TcpClient tcpClient)
     //}
 
     var buffer = new byte[8192];
-    byte[] response = new byte[] { };
-    int bytesRead;
-    int totalBytesRead = 0;
+    int countReadBytes;
+    int totalCountReadBytes = 0;
+    byte[] array = Array.Empty<byte>();
     while (true)
     {
-        while ((bytesRead = await stream.ReadAsync(buffer, totalBytesRead, buffer.Length - totalBytesRead)) > 0)
-            response.Append((byte)bytesRead);
+        while ((countReadBytes = await stream.ReadAsync(buffer, totalCountReadBytes, buffer.Length - totalCountReadBytes)) != '\n')
+        {
+            totalCountReadBytes += countReadBytes;
+            array.Append((byte)countReadBytes);
+        }
 
-        var sentence = Encoding.UTF8.GetString(response.ToArray());
+        var sentence = Encoding.UTF8.GetString(array);
 
+        Console.WriteLine(sentence);
+
+        totalCountReadBytes = 0;
         if (sentence.ToLower() == "end")
             break;
 
         await stream.WriteAsync(Encoding.UTF8.GetBytes(""));
-        response = new byte[] { };
+
     }
     tcpClient.Close();
 }
