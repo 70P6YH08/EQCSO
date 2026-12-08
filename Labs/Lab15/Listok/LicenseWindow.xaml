@@ -1,0 +1,13 @@
+﻿<Window x:Class="Listok.LicenseWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Listok"
+        mc:Ignorable="d"
+        Title="LicenseWindow" Height="225" Width="400" FontSize="30" Background="#567" Foreground="#abc">
+    <StackPanel VerticalAlignment="Center">
+        <TextBox x:Name="LicenseKeyTextBox" Width="300" Background="#abc" Height="50"/>
+        <Button x:Name="ActivateButton" Margin="0 20 0 0" Content="Активировать" Width="200" FontSize="20" Height="30" Click="ActivateButton_Click"/>
+    </StackPanel>
+</Window>
