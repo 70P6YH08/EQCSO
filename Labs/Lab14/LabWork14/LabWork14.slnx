@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AESalgoritm/AESEnryptor.csproj" Id="dbaa06ea-80e3-4d96-8ada-97ca12abc8ea" />
+  <Project Path="LabWork14/LabWork14.csproj" />
+  <Project Path="LabWork14Server/LabWork14Server.csproj" />
+</Solution>
