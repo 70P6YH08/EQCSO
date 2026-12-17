@@ -6,6 +6,6 @@ namespace Task3.Options
 {
     public partial class DirectoryOptions
     {
-        public const string DirectoryPath = "C:\\Users\\gorbu\\Desktop\\All\\collage\\4year1semestr\\EQCSO\\Labs\\Lab11\\LabWork11\\Task3\\SECRET_KEYS\\";
+        public const string DirectoryPath = "C:\\Users\\221\\Students\\ispp-31\\EQCSO\\Labs\\Lab11\\LabWork11\\Task3\\SECRET_KEYS";
     }
 }
